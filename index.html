@@ -489,7 +489,10 @@ const firebaseConfig = {
 const app = initializeApp(firebaseConfig);
 const db = getFirestore(app);
 
-const tabelaRef = doc(db,"tabelas","principal");
+const params = new URLSearchParams(window.location.search);
+const grupo = params.get("grupo") || "principal";
+
+const tabelaRef = doc(db,"tabelas",grupo);
 
 
 // carregar dados
