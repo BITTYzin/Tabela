@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+<meta charset="UTF-8">
+<title>Tabela de Disponibilidade</title>
+
+<style>
+
+body{
+font-family:Arial;
+text-align:center;
+}
+
+table{
+margin:auto;
+border-collapse:collapse;
+}
+
+th,td{
+border:2px solid black;
+padding:15px;
+text-align:center;
+}
+
+textarea{
+resize:none;
+text-align:center;
+font-size:18px;
+font-weight:bold;
+width:150px;
+height:25px;
+}
+
+button{
+margin:10px;
+padding:10px;
+font-size:16px;
+cursor:pointer;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Tabela de Disponibilidade</h2>
+
+<button onclick="salvarTabela()">💾 Salvar</button>
+<button onclick="limparTabela()">🗑 Limpar</button>
+
+<table>
+
+<tr>
+<th>NOME</th>
+<th>MANHÃ</th>
+<th>TARDE</th>
+<th>NOITE</th>
+<th>MADRUGADA</th>
+</tr>
+
+<tr>
+<td></td>
+<td>06:00 às 12:00</td>
+<td>12:00 às 18:00</td>
+<td>18:00 às 00:00</td>
+<td>00:00 às 06:00</td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+<tr>
+<td><textarea class="nome"></textarea></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+<td><input type="checkbox"></td>
+</tr>
+
+</table>
+
+<script type="module">
+
+import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+import { getFirestore, doc, setDoc, onSnapshot } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+const firebaseConfig = {
+  apiKey: "AIzaSyA-H-9QyVDviJG27xYIpbdgQY-SsskUDOc",
+  authDomain: "tabela-disponibilidade.firebaseapp.com",
+  projectId: "tabela-disponibilidade",
+  storageBucket: "tabela-disponibilidade.firebasestorage.app",
+  messagingSenderId: "4417767825",
+  appId: "1:4417767825:web:58293dd03ce21baadd3230",
+  measurementId: "G-YQX9N9C58C"
+};
+
+const app = initializeApp(firebaseConfig);
+const db = getFirestore(app);
+
+const tabelaRef = doc(db,"tabelas","principal");
+
+
+// carregar dados
+onSnapshot(tabelaRef,(docSnap)=>{
+
+if(docSnap.exists()){
+
+let dados = docSnap.data();
+
+document.querySelectorAll(".nome").forEach((campo,i)=>{
+
+campo.value = dados.nomes?.[i] || "";
+
+});
+
+document.querySelectorAll("input[type='checkbox']").forEach((c,i)=>{
+
+c.checked = dados.checks?.[i] || false;
+
+let td = c.parentElement;
+
+if(c.checked){
+td.style.backgroundColor="#8cff8c";
+}else{
+td.style.backgroundColor="#ff8c8c";
+}
+
+});
+
+}
+
+});
+
+
+// salvar tabela
+window.salvarTabela = async function(){
+
+let nomes = [];
+let checks = [];
+
+document.querySelectorAll(".nome").forEach(function(campo){
+nomes.push(campo.value);
+});
+
+document.querySelectorAll("input[type='checkbox']").forEach(function(c){
+checks.push(c.checked);
+});
+
+await setDoc(tabelaRef,{
+nomes: nomes,
+checks: checks
+},{merge:true});
+
+alert("Tabela salva!");
+
+}
+
+
+// limpar tabela
+window.limparTabela = async function(){
+
+await setDoc(tabelaRef,{
+nomes:["","","",""],
+checks:[false,false,false,false,false,false,false,false,false,false,false,false,false,false,false,false]
+});
+
+}
+
+</script>
+
+</body>
+</html>
